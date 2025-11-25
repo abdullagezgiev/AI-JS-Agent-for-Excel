@@ -111,6 +111,7 @@ class ExcelAIAgent {
             col.toLowerCase().includes('покупатель')
         );
 
+        
         console.log('🔍 Найдены колонки:', { priceCol, quantityCol, productCol, customerCol });
 
         // РАСЧЕТ ВЫРУЧКИ
